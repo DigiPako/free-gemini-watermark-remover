@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://digipako.github.io/free-gemini-watermark-remover/sitemap.xml
