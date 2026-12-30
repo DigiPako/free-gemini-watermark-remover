@@ -3,7 +3,7 @@
 [Open the editor](https://digipako.github.io/free-gemini-watermark-remover/) · [DIGIPAKO tools](https://digipako.github.io/)
 
 Free browser-based editor for small visible corner marks on images and short videos you have permission to edit.
-
+Demo - https://digipako.github.io/free-gemini-watermark-remover
 ## Features
 - Automatic and manual logo selection, adjustable gain, and localized cleanup.
 - Auto Hide Logo and Clean Faint Outline.
