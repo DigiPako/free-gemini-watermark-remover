@@ -1,0 +1,21 @@
+{
+  "name": "DIGIPAKO Free Gemini Watermark Remover",
+  "short_name": "DIGIPAKO Tools",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#09152c",
+  "theme_color": "#09152c",
+  "icons": [
+    {
+      "src": "favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
